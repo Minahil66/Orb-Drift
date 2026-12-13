@@ -31,11 +31,11 @@ Or use the branch dropdown at the top of this page on GitHub to browse them.
 
 ## Play
 
-Open `index.html` in any modern browser. If you saved the file under another name (for example `sketch_c_f.html`), open that file instead.
+Open `sketch_c_f.html` in any modern browser once you download/clone the repo. If you saved the file under another name, open that file instead.
 
 Three.js and the fonts are loaded from CDNs, so you need an internet connection the first time you play.
 
-To serve it locally:
+<!To serve it locally: 
 
 ```bash
 # Python
@@ -45,7 +45,7 @@ python3 -m http.server 8000
 npx serve .
 ```
 
-Then visit `http://localhost:8000`.
+Then visit `http://localhost:8000`. -->
 
 ## Controls
 
