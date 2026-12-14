@@ -78,9 +78,4 @@ Gameplay and visual values (such as pixel scale, island size and colors) live in
 
 Any modern browser with WebGL support (Chrome, Edge, Firefox, Safari), on desktop or mobile.
 
-## License
-
-Add a license of your choice, for example MIT, by creating a `LICENSE` file.
-
-
 The initial prompts for this game were provided during the ai baithak: https://ai-baithak.com/prompts#part-1 here
