@@ -31,7 +31,7 @@ Or use the branch dropdown at the top of this page on GitHub to browse them.
 
 ## Play
 
-Open `sketch_c_f.html` in any modern browser once you download/clone the repo. If you saved the file under another name, open that file instead.
+Open `refined.html` in any modern browser once you download/clone the repo. If you saved the file under another name, open that file instead.
 
 Three.js and the fonts are loaded from CDNs, so you need an internet connection the first time you play.
 
